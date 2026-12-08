@@ -100,8 +100,9 @@
 
         .hero-photo img {
             display: block;
-            width: 300px;
-            height: 300px;
+            width: clamp(260px, 30vw, 380px);
+            height: auto;
+            aspect-ratio: 1;
             object-fit: cover;
         }
 
@@ -130,8 +131,7 @@
             }
 
             .hero-photo img {
-                width: 120px;
-                height: 120px;
+                width: 160px;
             }
         }
     </style>

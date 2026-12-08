@@ -7,7 +7,7 @@ Personal site for Scott Glasgow, served by GitHub Pages at [sglasgow.com](https:
 - **index.html** - Homepage with an interactive physics hero (draggable balls linking to projects), three featured project cards, a short about teaser, and contact
 - **about.html** - Personal story, from Akron to 39 countries, told as a timeline with stats, a travel strip, and scroll reveals
 - **cv.html** - Source for the CV PDF, not linked from the site and marked `noindex`. Carries its own `@media print` rules, regenerate `Scott_Glasgow_CV.pdf` with `python3 tools/cv/render.py`. Keep it in sync with `publications.html`
-- **projects.html** - Project cards (Fresho, FinMango, Raging Robot Radio, and archived work), a "Reach" section, and a closing invite
+- **projects.html** - Project cards (Fresho, FinMango, Raging Robot Radio, CourtTally in progress, and archived work), a "Reach" section, and a closing invite
 - **publications.html** - Titled "Writing & Talks". Three highlight cards (paper, op-ed, book), a Talks section (TEDx video, both talk links, venues), then media mentions, podcasts, and earlier research
 - **travel.html** - Masonry photo gallery with lightbox, fed by WebP thumbnails
 - **speaking.html** - Redirect stub to `publications.html#talks`, kept so old links work. Marked `noindex`

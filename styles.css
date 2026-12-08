@@ -235,6 +235,12 @@ section p {
     gap: 32px;
 }
 
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -472,7 +478,8 @@ footer p {
         opacity: 0.6;
     }
 
-    .grid-3 {
+    .grid-3,
+    .grid-2 {
         grid-template-columns: 1fr;
     }
 

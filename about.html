@@ -57,19 +57,10 @@
             max-width: 560px;
         }
 
-        /* Portrait with an offset accent block behind it */
         .portrait {
             position: relative;
             margin: 0 0 0 auto;
             width: min(100%, 420px);
-        }
-
-        .portrait::before {
-            content: "";
-            position: absolute;
-            inset: 24px -24px -24px 24px;
-            background: var(--accent-color);
-            z-index: 0;
         }
 
         .portrait img {
